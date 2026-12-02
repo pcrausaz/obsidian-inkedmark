@@ -5,6 +5,18 @@ All notable changes to InkedMark are documented here. The format follows
 [semver](https://semver.org/). The GitHub Release notes for each tag are
 extracted from the matching section of this file by `release.yml`.
 
+## [1.5.3] - 2026-12-02
+
+Maintenance release clearing dependency advisories in the development tools.
+No plugin behavior changes.
+
+### Security
+
+- `minimatch` 11.0.10 (GHSA-cf2h-pxjq-68xw, GHSA-c859-jr93-m5j4,
+  GHSA-hqmv-qgp3-jx75, #35) — dev toolchain, via ESLint.
+- `cross-spawn` 7.1.2 (GHSA-ghv9-86vm-4v8m, command injection on Windows) —
+  dev toolchain, via ESLint; caught by `npm audit`.
+
 ## [1.5.2] - 2026-11-17
 
 ### Added
