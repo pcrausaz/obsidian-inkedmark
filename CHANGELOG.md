@@ -5,6 +5,19 @@ All notable changes to InkedMark are documented here. The format follows
 [semver](https://semver.org/). The GitHub Release notes for each tag are
 extracted from the matching section of this file by `release.yml`.
 
+## [1.5.4] - 2026-12-17
+
+Maintenance release clearing dependency advisories in the development tools.
+No plugin behavior changes.
+
+### Security
+
+- `vite` 8.4.4 (GHSA-p4f5-76q4-ffq7, remote code execution via a
+  network-exposed dev server, #36) — dev toolchain, via vitest; the plugin is
+  bundled with esbuild and never ran a Vite server.
+- `semver` 7.8.6 / 6.3.2 (GHSA-rfgr-cjwv-66j6, ReDoS in range parsing, #37) —
+  dev toolchain, via ESLint plugins.
+
 ## [1.5.3] - 2026-12-02
 
 Maintenance release clearing dependency advisories in the development tools.
