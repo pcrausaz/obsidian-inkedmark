@@ -5,6 +5,16 @@ All notable changes to InkedMark are documented here. The format follows
 [semver](https://semver.org/). The GitHub Release notes for each tag are
 extracted from the matching section of this file by `release.yml`.
 
+## [1.5.5] - 2026-12-30
+
+Maintenance release clearing a dependency advisory in the development tools.
+No plugin behavior changes.
+
+### Security
+
+- `minimatch` 11.0.31 (GHSA-p9q2-3w37-w9wr, compile-time CPU DoS, #38) — dev
+  toolchain, via ESLint.
+
 ## [1.5.4] - 2026-12-17
 
 Maintenance release clearing dependency advisories in the development tools.
